@@ -1,5 +1,5 @@
 # Business Requirements Specification (BRS)
-BRS IS
+The business requirement specification is a document that details the entire scope of the project for the success of the project. It includes the project's objectives, scope and requirements, stakeholders, and many reviews for any changes. 
 # Reading Notes
 ## SWEBOKWIKI Business or Mission Analysis
 ### https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
