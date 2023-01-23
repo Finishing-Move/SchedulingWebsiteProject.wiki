@@ -12,7 +12,7 @@ The business requirement specification is a document that details the entire sco
 ![image](https://user-images.githubusercontent.com/80493630/213963090-03cb078d-f654-4771-a1ec-5dda2396ee0a.png)
 
 ## Business requirements specification (BRS) content
-![image](https://user-images.githubusercontent.com/80493630/213963113-04275c55-5ea9-49e8-8344-84c7f9a33382.png)
+![image](https://user-images.githubusercontent.com/80493630/213965119-833ed355-174f-421c-8735-2a009f26c67c.png)
 
 ## An Introduction to Business Analysis and the Business Analyst Process Framework
 ![image](https://user-images.githubusercontent.com/80493630/213963147-0d0f9bbc-a088-4399-b835-b4d88ad8ee36.png)
