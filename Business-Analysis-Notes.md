@@ -15,7 +15,11 @@ The business requirement specification is a document that details the entire sco
 ![image](https://user-images.githubusercontent.com/80493630/213963113-04275c55-5ea9-49e8-8344-84c7f9a33382.png)
 
 ## An Introduction to Business Analysis and the Business Analyst Process Framework
+![image](https://user-images.githubusercontent.com/80493630/213963147-0d0f9bbc-a088-4399-b835-b4d88ad8ee36.png)
+
 ## The Business Analyst
+![image](https://user-images.githubusercontent.com/80493630/213963166-c429053c-66df-47f7-a92f-280f4b3c5149.png)
+
 ## Establishing the Business Requirements
 
 
