@@ -1,3 +1,1 @@
-# #Welcome to the SchedulingWebsiteProject wiki!
-
-This is a placeholder page for the site
+# CEN 3073 Project
