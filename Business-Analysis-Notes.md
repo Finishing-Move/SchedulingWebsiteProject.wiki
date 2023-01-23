@@ -24,4 +24,4 @@ The business requirement specification is a document that details the entire sco
 
 
 # MY Business Analysis
-In preparations to create a Business Requirements Specification, speaking to the client/sponsor to identifying, understanding, and analyze what the client/sponsor problems or opportunities are and possibly identifying solutions.
+In preparations to create a Business Requirements Specification, speaking to the client/sponsor to identifying, understanding, and analyze what the client/sponsor problems or opportunities are. After that, knowing the scope of the project within the business, its goals, costs, deadlines, and deliverables. 
