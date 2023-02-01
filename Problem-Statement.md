@@ -4,5 +4,5 @@ The business is still using a traditional method of scheduling people that being
 # Assumptions
 * The establishment has working internet connection. 
 * The employees know how to use a computer. 
-* Customers that have walked in understand that those that scheduled an appointment before hand get priority.
+* Customers that have a walk in appointment understand that those that scheduled an appointment before hand get priority.
 * Customers will eventually get service done to them as long as they show up.
