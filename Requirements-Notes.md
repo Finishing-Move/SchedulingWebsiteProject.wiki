@@ -105,9 +105,11 @@ The scheduling system shall display the receipt/details of the appointment for t
 
 ## Characteristics of this individual requirements
 
-Verifiable: The requirement can be proven to the when they customer confirms their appointment. 
-Necessary: Defines an essential part of the scheduling system.
-Feasible: It is possible to create this screen as it will just change the user's menu to where it confirms the appointment.  
+**Verifiable:** The requirement can be proven to the when they customer confirms their appointment. 
+
+**Necessary:** Defines an essential part of the scheduling system.
+
+**Feasible:** It is possible to create this screen as it will just change the user's menu to where it confirms the appointment.  
 
 ## Requirements language criteria
 
@@ -116,6 +118,9 @@ The requirement statement written avoids superlatives, subjective languages, vag
 ## Requirements attributes
 
 **Identification:** confirmation-screen
+
 **Stakeholder Priority:**  High priority - Important for the user to know the details of their appointment. 
+
 **Type:**  Product requirement - It is a part of the system that needs to be developed and is not a constraint on the development process of the product.
+
 **Difficulty** Easy - Displays all the details of the appointment. 
