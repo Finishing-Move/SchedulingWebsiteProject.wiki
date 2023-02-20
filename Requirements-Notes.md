@@ -114,6 +114,8 @@ Feasible: It is possible to create this screen as it will just change the user's
 The requirement statement written avoids superlatives, subjective languages, vague pronouns, ambiguous terms, non-verifiable terms, comparative phrases, loopholes, implying totality.
 
 ## Requirements attributes
-**Identification: ** confirmation-screen
-**Stakeholder Priority: **  High priority - Important for the user to know the details of their appointment. 
-**Type:**
+
+**Identification:** confirmation-screen
+**Stakeholder Priority:**  High priority - Important for the user to know the details of their appointment. 
+**Type:**  Product requirement - It is a part of the system that needs to be developed and is not a constraint on the development process of the product.
+**Difficulty** Easy - Displays all the details of the appointment. 
