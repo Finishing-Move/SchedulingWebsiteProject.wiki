@@ -1,5 +1,1 @@
-<object data="Business Requirements Specification (BRS).pdf" type="application/pdf" width="700px" height="700px">
-<embed src="Business Requirements Specification (BRS).pdf">
-</embed>
-</object>
-
+[Business.Requirements.Specification.BRS.pdf](https://github.com/Finishing-Move/SchedulingWebsiteProject/files/10890769/Business.Requirements.Specification.BRS.pdf.)
