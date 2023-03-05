@@ -1,2 +1,1 @@
-Business Requirements Specification (BRS).pdf
 https://github.com/Finishing-Move/SchedulingWebsiteProject/blob/8904033a45fe075ff3b0a8b8867dfca931abf81e/Business%20Requirements%20Specification%20(BRS).pdf
