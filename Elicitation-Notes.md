@@ -22,5 +22,18 @@
 **Software Engineers** - The developers of the software, intending to profit from the development of the software. They have direct influence on the software's development, cost, and delivery.
 
 ## Identifying Stakeholders
+Interviews with the clients would provide most of the major stakeholders in the project. Another way to get any extra stakeholders would be to have facilitated meetings with multiple people to get any stakeholders that hold influence on the project. Then prioritizing stakeholders would help to prioritize the needs of the project. 
 
 ## Sources
+**Goals** - Objective and motivation of the software. Software engineers need to pay attention to the values and cost of a goal. 
+
+**Domain Knowledge** - Background of all the requirements gathered during the elicitation process. The understanding of the project, goal, and activities. 
+
+**Stakeholders** - The people who have an influence on the success and development of the project. Software engineers need to manage the ideas of multiple stakeholders. 
+
+**Business Rules** - These can define and constrain the structure of the business itself. 
+
+**Operational Environment** - Factors of the environment can affect the software's development itself as they can affect the feasibility, cost, and restrict the design choice of the software. 
+
+**Organizational Environment** - How the software affects the business its being integrated in. 
+
