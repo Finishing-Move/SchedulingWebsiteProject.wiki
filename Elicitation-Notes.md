@@ -37,6 +37,6 @@ Interviews with the clients would provide most of the major stakeholders in the 
 
 **Organizational Environment** - How the software affects the business its being integrated in. 
 
-## User Charactistics
+## User Characteristics
 
 https://github.com/Finishing-Move/SchedulingWebsiteProject/wiki/User-Characteristics
